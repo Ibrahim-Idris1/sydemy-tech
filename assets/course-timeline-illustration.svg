@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" fill="none">
+  <defs>
+    <linearGradient id="canvas" x1="120" y1="70" x2="780" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2940"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="line" x1="170" y1="340" x2="735" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8CA9FF"/>
+      <stop offset="1" stop-color="#C9F36A"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="28" width="844" height="624" rx="26" fill="url(#canvas)"/>
+  <circle cx="727" cy="142" r="115" fill="#8CA9FF" fill-opacity=".06"/>
+  <circle cx="727" cy="142" r="80" stroke="#8CA9FF" stroke-opacity=".14"/>
+  <text x="78" y="108" fill="#C9F36A" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.4">THREE-MONTH LEARNING PATH</text>
+  <text x="78" y="148" fill="#F4F6FB" font-family="Arial, sans-serif" font-size="27" font-weight="700">Learn together. Practice with purpose.</text>
+  <path d="M183 330h534" stroke="url(#line)" stroke-linecap="round" stroke-width="4"/>
+  <path d="m702 316 19 14-19 14" stroke="#C9F36A" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="82" y="221" width="225" height="246" rx="15" fill="#111B2D" stroke="#D8E4F5" stroke-opacity=".18"/>
+  <rect x="337" y="221" width="225" height="246" rx="15" fill="#111B2D" stroke="#D8E4F5" stroke-opacity=".18"/>
+  <rect x="592" y="221" width="225" height="246" rx="15" fill="#111B2D" stroke="#C9F36A" stroke-opacity=".36"/>
+  <circle cx="194" cy="330" r="41" fill="#8CA9FF" fill-opacity=".13" stroke="#8CA9FF" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M178 330h32m-16-16v32" stroke="#8CA9FF" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="449" cy="330" r="41" fill="#8CA9FF" fill-opacity=".13" stroke="#8CA9FF" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M430 337c4-13 10-20 19-20s15 7 19 20m-29-12a10 10 0 1 0 20 0 10 10 0 0 0-20 0Z" stroke="#8CA9FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  <circle cx="704" cy="330" r="41" fill="#C9F36A" fill-opacity=".12" stroke="#C9F36A" stroke-opacity=".75" stroke-width="2"/>
+  <path d="M704 305 724 313v14c0 14-8 23-20 28-12-5-20-14-20-28v-14l20-8Z" stroke="#C9F36A" stroke-linejoin="round" stroke-width="2.5"/>
+  <path d="m695 329 7 7 13-15" stroke="#C9F36A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  <text x="103" y="270" fill="#C9F36A" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">MONTHS 1–2</text>
+  <text x="358" y="270" fill="#C9F36A" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">MONTHS 1–2</text>
+  <text x="613" y="270" fill="#C9F36A" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">MONTH 3</text>
+  <text x="106" y="410" fill="#F4F6FB" font-family="Arial, sans-serif" font-size="15" font-weight="700">Learn the foundations</text>
+  <text x="106" y="435" fill="#A7B0C4" font-family="Arial, sans-serif" font-size="11">Logs, SIEM, detections</text>
+  <text x="361" y="410" fill="#F4F6FB" font-family="Arial, sans-serif" font-size="15" font-weight="700">Investigate as a team</text>
+  <text x="361" y="435" fill="#A7B0C4" font-family="Arial, sans-serif" font-size="11">Triage, response, reporting</text>
+  <text x="616" y="410" fill="#F4F6FB" font-family="Arial, sans-serif" font-size="15" font-weight="700">Apply your learning</text>
+  <text x="616" y="435" fill="#A7B0C4" font-family="Arial, sans-serif" font-size="11">Guided simulated SOC project</text>
+  <rect x="82" y="516" width="735" height="74" rx="11" fill="#0B1321" stroke="#D8E4F5" stroke-opacity=".12"/>
+  <circle cx="118" cy="553" r="14" fill="#C9F36A" fill-opacity=".12"/>
+  <path d="m112 553 4 4 8-9" stroke="#C9F36A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <text x="148" y="549" fill="#F4F6FB" font-family="Arial, sans-serif" font-size="12" font-weight="700">Live instructor-led classes</text>
+  <text x="148" y="570" fill="#A7B0C4" font-family="Arial, sans-serif" font-size="10">Two sessions each week · Two hours per session</text>
+  <text x="655" y="558" fill="#A7B0C4" font-family="Arial, sans-serif" font-size="10">FEB 2027 COHORT</text>
+</svg>

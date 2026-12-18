@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="70" x2="790" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2940"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="222" y1="174" x2="683" y2="505" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17243A"/>
+      <stop offset="1" stop-color="#0C1423"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="251" y1="228" x2="574" y2="427" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9F36A"/>
+      <stop offset="1" stop-color="#8CA9FF"/>
+    </linearGradient>
+    <filter id="shadow" x="86" y="106" width="730" height="510" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <rect x="28" y="28" width="844" height="624" rx="26" fill="url(#background)"/>
+  <circle cx="710" cy="145" r="118" fill="#C9F36A" fill-opacity=".08"/>
+  <circle cx="710" cy="145" r="82" stroke="#C9F36A" stroke-opacity=".14"/>
+  <circle cx="710" cy="145" r="53" stroke="#8CA9FF" stroke-opacity=".16"/>
+  <ellipse cx="451" cy="532" rx="299" ry="38" fill="#000" fill-opacity=".4" filter="url(#shadow)"/>
+  <rect x="154" y="126" width="592" height="386" rx="18" fill="#080E18" stroke="#D8E4F5" stroke-opacity=".22" stroke-width="2"/>
+  <rect x="170" y="142" width="560" height="352" rx="10" fill="url(#screen)"/>
+  <path d="M170 152a10 10 0 0 1 10-10h540a10 10 0 0 1 10 10v31H170v-31Z" fill="#202E44"/>
+  <circle cx="190" cy="162" r="4" fill="#FF8D82"/>
+  <circle cx="207" cy="162" r="4" fill="#F5CD53"/>
+  <circle cx="224" cy="162" r="4" fill="#C9F36A"/>
+  <rect x="253" y="155" width="226" height="14" rx="7" fill="#0C1423"/>
+  <text x="192" y="210" fill="#C9F36A" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">SECURITY OPERATIONS · TRAINING LAB</text>
+  <text x="192" y="241" fill="#F4F6FB" font-family="Arial, sans-serif" font-size="21" font-weight="700">Investigation workspace</text>
+  <rect x="192" y="260" width="240" height="145" rx="9" fill="#0C1423" stroke="#D8E4F5" stroke-opacity=".12"/>
+  <text x="210" y="284" fill="#A7B0C4" font-family="Arial, sans-serif" font-size="10" letter-spacing="1">EVENT ACTIVITY</text>
+  <path d="M210 371h205M210 345h205M210 319h205" stroke="#D8E4F5" stroke-opacity=".1"/>
+  <path d="m210 359 28-14 28 8 30-42 28 20 30-13 25 6 28-25" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="324" cy="311" r="5" fill="#C9F36A"/>
+  <circle cx="407" cy="299" r="5" fill="#8CA9FF"/>
+  <rect x="447" y="260" width="265" height="65" rx="9" fill="#0C1423" stroke="#D8E4F5" stroke-opacity=".12"/>
+  <circle cx="478" cy="292" r="13" fill="#C9F36A" fill-opacity=".12"/>
+  <path d="M478 284v9l6 4" stroke="#C9F36A" stroke-linecap="round" stroke-width="2"/>
+  <text x="502" y="289" fill="#F4F6FB" font-family="Arial, sans-serif" font-size="12" font-weight="700">Review the evidence</text>
+  <text x="502" y="307" fill="#A7B0C4" font-family="Arial, sans-serif" font-size="10">Separate signals from assumptions</text>
+  <rect x="447" y="340" width="265" height="65" rx="9" fill="#0C1423" stroke="#D8E4F5" stroke-opacity=".12"/>
+  <circle cx="478" cy="372" r="13" fill="#8CA9FF" fill-opacity=".14"/>
+  <path d="M472 372h12m-6-6v12" stroke="#8CA9FF" stroke-linecap="round" stroke-width="2"/>
+  <text x="502" y="369" fill="#F4F6FB" font-family="Arial, sans-serif" font-size="12" font-weight="700">Write a clear handoff</text>
+  <text x="502" y="387" fill="#A7B0C4" font-family="Arial, sans-serif" font-size="10">Explain decisions and open questions</text>
+  <path d="M127 512h646l-54 57H181l-54-57Z" fill="#26354D" stroke="#D8E4F5" stroke-opacity=".2" stroke-width="2"/>
+  <path d="M346 524h209l15 18H331l15-18Z" fill="#111A2A"/>
+  <rect x="381" y="578" width="138" height="12" rx="6" fill="#65748A" fill-opacity=".7"/>
+  <rect x="663" y="445" width="108" height="108" rx="24" fill="#C9F36A"/>
+  <path d="M717 465 746 476v20c0 20-12 33-29 40-17-7-29-20-29-40v-20l29-11Z" fill="#142035"/>
+  <path d="m704 496 9 9 18-21" stroke="#C9F36A" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+</svg>

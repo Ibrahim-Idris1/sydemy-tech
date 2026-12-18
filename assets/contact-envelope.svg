@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#8CA9FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" role="img" aria-labelledby="contact-title">
+  <title id="contact-title">Contact</title>
+  <rect x="3" y="5" width="18" height="14" rx="2"/>
+  <path d="m4 7 8 6 8-6"/>
+</svg>
