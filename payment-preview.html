@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fa">
+  <meta name="description" content="Preview the SOC Analyst course payment checkout. Stripe payments are not connected yet.">
+  <title>Payment Preview | Sydemy Tech</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body class="checkout-preview-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="checkout-preview-header">
+    <div class="checkout-preview-header-inner">
+      <a class="checkout-preview-brand" href="index.html">Sydemy Tech <span>Cybersecurity Academy</span></a>
+      <span class="checkout-preview-badge">Checkout preview</span>
+    </div>
+  </header>
+  <main id="main" class="checkout-preview-main">
+    <div class="checkout-preview-intro">
+      <span class="checkout-preview-step">PAYMENT CHECKOUT PREVIEW</span>
+      <h1>Review your selected plan.</h1>
+      <p>Confirm the plan you selected before continuing.</p>
+    </div>
+    <div class="checkout-preview-alert" role="note">
+      <strong>Demo only — Stripe is not connected.</strong>
+      <span>This page will not charge you. Do not enter real payment details.</span>
+    </div>
+    <div class="checkout-preview-grid" data-checkout-preview>
+      <section class="checkout-preview-panel" aria-labelledby="payment-title">
+        <div class="checkout-preview-panel-heading">
+          <span class="checkout-preview-step">PAYMENT METHOD</span>
+          <h2 id="payment-title">Payment details</h2>
+          <p>Card entry will be enabled when Stripe is connected.</p>
+        </div>
+        <fieldset class="checkout-preview-fields" disabled>
+          <legend>Card details — unavailable in this preview</legend>
+          <label>Cardholder name<input type="text" placeholder="Available after Stripe setup"></label>
+          <label>Card number<input type="text" placeholder="No card details are collected"></label>
+          <div class="checkout-preview-field-row">
+            <label>Expiry date<input type="text" placeholder="MM / YY"></label>
+            <label>Security code<input type="text" placeholder="CVC"></label>
+          </div>
+        </fieldset>
+        <button class="checkout-preview-pay" type="button" disabled>Stripe is not connected</button>
+        <p class="checkout-preview-secure-note">No payment information is sent or stored on this demo page.</p>
+      </section>
+      <aside class="checkout-preview-summary" aria-labelledby="summary-title">
+        <span class="checkout-preview-step">ORDER SUMMARY</span>
+        <h2 id="summary-title">SOC Analyst Training</h2>
+        <p class="checkout-preview-cohort">February 2027 cohort · 3-month course</p>
+        <dl>
+          <div><dt>Selected plan</dt><dd data-plan-name>Loading plan…</dd></div>
+          <div><dt>Due today</dt><dd data-plan-due>—</dd></div>
+          <div><dt>Payment schedule</dt><dd data-plan-schedule>—</dd></div>
+          <div class="checkout-preview-total"><dt>Total</dt><dd data-plan-total>—</dd></div>
+        </dl>
+        <p class="checkout-preview-currency">Currency: USD</p>
+      </aside>
+    </div>
+    <p class="checkout-preview-error" data-plan-error role="alert" hidden></p>
+    <a class="checkout-preview-return" href="apply.html">← Return to the application</a>
+  </main>
+  <footer class="footer checkout-preview-footer">
+    <div class="wrap footer-bottom">
+      <span>© <span data-year></span> Sydemy Tech</span>
+      <span>Payment preview only · No live transactions</span>
+    </div>
+  </footer>
+</body>
+</html>

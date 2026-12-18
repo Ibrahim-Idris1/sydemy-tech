@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Apply for Sydemy Tech's February 2027 SOC Analyst Training course. Choose from payment plans starting at $500 USD.">
+  <title>Apply | Sydemy Tech</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site-config.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar"><div class="wrap nav"><a class="brand" href="index.html" aria-label="Sydemy Tech home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.8 20 6v5.5c0 5.2-3.4 8.5-8 9.7-4.6-1.2-8-4.5-8-9.7V6l8-3.2Z" stroke="currentColor" stroke-width="1.8"/><path d="M12 9.5v3.2M7.5 17h9M8.2 17l3.8-4 3.8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="8.5" r="1.5" fill="currentColor"/><circle cx="7" cy="17.5" r="1.5" fill="currentColor"/><circle cx="17" cy="17.5" r="1.5" fill="currentColor"/></svg></span><span class="brand-name">Sydemy Tech<span>Cybersecurity Academy</span></span></a><button class="nav-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><nav class="nav-links" id="primary-navigation" data-open="false" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="programs.html">Programs</a><a href="soc-analyst-bootcamp.html">SOC Analyst</a><a href="contact.html">Contact</a><a class="button button-small" href="apply.html" aria-current="page">Apply now <span aria-hidden="true">→</span></a></nav></div></header>
+  <main id="main">
+    <section class="page-hero"><div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Apply</span></nav><span class="eyebrow">February 2027 cohort</span><h1>Apply for SOC Analyst Training.</h1><p class="lead">Submit your application for the three-month course. Our team will review it and respond by email with next steps.</p></div></section>
+    <section class="section"><div class="wrap apply-form-wrap">
+      <div class="form-card" id="application">
+        <h2 class="form-title">SOC Analyst Course Application</h2>
+        <p>Choose your preferred payment plan below. This form does not collect payment details.</p>
+        <form class="form-grid" action="https://formspree.io/f/xrbllgva" method="POST" data-formspree data-form-type="application">
+          <div class="field">
+            <label for="application-name">Full name</label>
+            <input id="application-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required>
+          </div>
+          <div class="field">
+            <label for="application-email">Email</label>
+            <input id="application-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="application-phone">Phone (optional)</label>
+            <input id="application-phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 555 5555">
+          </div>
+          <div class="field">
+            <label for="application-plan">Preferred payment plan</label>
+            <select id="application-plan" name="payment_plan" required>
+              <option value="" selected disabled>Select a payment plan</option>
+              <option value="pay-once">Pay once — $500 USD total</option>
+              <option value="split-two">Split in two — 2 × $275 USD; $550 USD total</option>
+              <option value="monthly">Monthly — 4 × $150 USD; $600 USD total</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="application-experience">Cybersecurity experience</label>
+            <select id="application-experience" name="experience" required>
+              <option value="" selected disabled>Select your experience</option>
+              <option value="No prior experience">No prior experience</option>
+              <option value="Some self-study or training">Some self-study or training</option>
+              <option value="Working toward an entry-level role">Working toward an entry-level role</option>
+              <option value="Currently working in IT or cybersecurity">Currently working in IT or cybersecurity</option>
+            </select>
+          </div>
+          <input type="hidden" name="cohort" value="February 2027">
+          <input type="hidden" name="course" value="SOC Analyst Training">
+          <input type="hidden" name="form_type" value="Application">
+          <div class="field field-full">
+            <label for="application-goals">Why do you want to join this program?</label>
+            <textarea id="application-goals" name="goals" placeholder="Briefly tell us about your goals and what you hope to learn." required></textarea>
+          </div>
+          <input type="hidden" name="_subject" value="New SOC Analyst course application">
+          <input type="text" name="_gotcha" aria-hidden="true" tabindex="-1" autocomplete="off" style="display:none">
+          <label class="consent field-full">
+            <input name="privacy-consent" type="checkbox" required>
+            <span>I agree that Sydemy Tech may use this information to review my application and respond to me. <a href="privacy.html">Privacy Policy</a></span>
+          </label>
+          <div class="field-full">
+            <button class="button" type="submit">Submit application <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="form-status field-full" role="status" aria-live="polite" tabindex="-1"></p>
+        </form>
+        <p class="form-note">After you submit, you’ll see a checkout preview for your selected plan. Stripe is not connected yet, so no payment will be taken. General questions should use the <a href="contact.html">contact form</a>.</p>
+      </div>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-main"><div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.8 20 6v5.5c0 5.2-3.4 8.5-8 9.7-4.6-1.2-8-4.5-8-9.7V6l8-3.2Z" stroke="currentColor" stroke-width="1.8"/><path d="M12 9.5v3.2M7.5 17h9M8.2 17l3.8-4 3.8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="8.5" r="1.5" fill="currentColor"/><circle cx="7" cy="17.5" r="1.5" fill="currentColor"/><circle cx="17" cy="17.5" r="1.5" fill="currentColor"/></svg></span><span class="brand-name">Sydemy Tech<span>Cybersecurity Academy</span></span></a><p>Hands-on cybersecurity education focused on practical SOC Analyst skills.</p></div><div><h2 class="footer-title">Explore</h2><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="programs.html">Programs</a></li><li><a href="soc-analyst-bootcamp.html">SOC Analyst Training</a></li></ul></div><div><h2 class="footer-title">Information</h2><ul class="footer-links"><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Course Policies</a></li></ul></div></div><div class="wrap footer-bottom"><span>© <span data-year></span> Sydemy Tech</span><span>February 2027 cohort</span></div></footer>
+</body>
+</html>
